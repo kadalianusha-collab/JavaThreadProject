@@ -1,7 +1,7 @@
 interface Vehicle {
     void start();
 }
-//kadali
+
 
 class Bike implements Vehicle {
     public void start() {
